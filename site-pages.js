@@ -1,0 +1,1 @@
+let current="fr";const btn=document.getElementById("lang");btn?.addEventListener("click",()=>{current=current==="fr"?"en":"fr";document.documentElement.lang=current;document.querySelectorAll("[data-fr][data-en]").forEach(el=>el.innerHTML=el.dataset[current]);btn.textContent=current==="fr"?"EN ↗":"FR ↗";});
