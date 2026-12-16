@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oladele41-glitch.github.io/ALVORA/sitemap.xml
