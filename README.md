@@ -1,21 +1,23 @@
 # ALVORA — Independent Digital Studio
 
-A bilingual (French / English), responsive showcase website for ALVORA.
+Bilingual French / English responsive studio website hosted on GitHub Pages.
 
-## Files
-- `index.html` — page structure and content
-- `styles.css` — visual system, responsive layout and motion
-- `script.js` — language switcher, mobile navigation, scroll progress and reveal effects
+## Included
+- Future Lab visual identity, responsive layout and motion effects.
+- French / English language switcher.
+- Product showcase and expandable product catalogue.
+- AgriSuivi link to the live application; CERTISHIELD AI shown as in development.
+- Contact form that prepares a message in the visitor's email application.
+- Basic search and social sharing metadata.
 
-## Preview locally
-Open `index.html` in a browser. An internet connection is required for Google Fonts.
+## Publish
+GitHub Pages uses branch `main` and folder `/(root)`.
+Public URL: https://oladele41-glitch.github.io/ALVORA/
 
-## Publish with GitHub Pages
-1. Open the repository Settings.
-2. Open Pages in the left sidebar.
-3. Under Build and deployment, choose **Deploy from a branch**.
-4. Select branch **main** and folder **/(root)**, then Save.
-5. Wait for GitHub Pages to publish. The site URL will be shown in Settings → Pages.
-
-## Before launch
-The contact address `contact@alvora.studio` is a placeholder. Replace it in `index.html` with an active address before sharing the site.
+## Before commercial promotion
+- The contact form currently opens the visitor's email app using `contact@alvora.studio`. Verify and activate this mailbox or replace it with a hosted form endpoint.
+- No WhatsApp number is displayed because a verified business number has not been provided.
+- The custom domain `alvora.studio` must be owned and DNS configured before it can replace the GitHub Pages address.
+- Product preview artwork is illustrative, not live product data or customer evidence.
+- Add appropriate legal and privacy pages before collecting visitor information through a hosted service or analytics.
+- Do not add testimonials, client counts or performance claims without evidence.
