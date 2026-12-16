@@ -7,6 +7,13 @@ copy.fr.catalogCerti="Documents fournisseurs et conformité agroalimentaire";cop
 copy.fr.catalogLive="EN LIGNE";copy.en.catalogLive="LIVE";copy.fr.catalogBuild="EN CONSTRUCTION";copy.en.catalogBuild="IN DEVELOPMENT";
 copy.fr.catalogNext="À venir";copy.en.catalogNext="Coming next";copy.fr.catalogFuture="De nouvelles idées en exploration.";copy.en.catalogFuture="New ideas currently being explored.";copy.fr.catalogExplore="EN EXPLORATION";copy.en.catalogExplore="EXPLORING";
 copy.fr.formName="Votre nom";copy.en.formName="Your name";copy.fr.formEmail="Votre e-mail";copy.en.formEmail="Your email";copy.fr.formSubject="Sujet";copy.en.formSubject="Subject";copy.fr.formMessage="Votre message";copy.en.formMessage="Your message";copy.fr.formSend="Préparer mon message";copy.en.formSend="Prepare my message";copy.fr.formNote="Ce formulaire prépare un e-mail dans votre application de messagerie. Aucun message ne sera stocké sur ce site.";copy.en.formNote="This form prepares an email in your mail app. No message is stored on this website.";
+
+copy.fr.conceptPreview="APERÇU CONCEPTUEL";copy.en.conceptPreview="CONCEPT PREVIEW";
+copy.fr.mockChart="APERÇU CONCEPTUEL — DONNÉES ILLUSTRATIVES";copy.en.mockChart="CONCEPT PREVIEW — ILLUSTRATIVE DATA";
+copy.fr.mockStat1="EFFECTIFS";copy.en.mockStat1="LIVESTOCK";
+copy.fr.mockStat2="PRODUCTIONS";copy.en.mockStat2="PRODUCTIONS";
+copy.fr.mockStat3="DÉPENSES";copy.en.mockStat3="EXPENSES";
+copy.fr.mockValue="Données illustratives";copy.en.mockValue="Illustrative data";
 let lang="fr";const langBtn=document.getElementById("lang");langBtn.addEventListener("click",()=>{lang=lang==="fr"?"en":"fr";document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(copy[lang][key])el.innerHTML=copy[lang][key]});langBtn.innerHTML=(lang==="fr"?"EN":"FR")+" <span>↗</span>"});
 const menu=document.getElementById("menu");menu.addEventListener("click",()=>document.querySelector("nav").classList.toggle("open"));document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector("nav").classList.remove("open")));
 const progress=document.getElementById("progress");window.addEventListener("scroll",()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+"%"},{passive:true});
